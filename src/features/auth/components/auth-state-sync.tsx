@@ -1,12 +1,12 @@
-import { onAuthStateChanged } from 'firebase/auth';
-import { useEffect } from 'react';
+import { onAuthStateChanged } from "firebase/auth";
+import { useEffect } from "react";
 
-import { auth } from '@/core/config/firebase';
-import { queryClient } from '@/app/query-client';
-import { useWorkoutStore } from '@/features/workout/store/workout-store';
-import { useAppDispatch } from '@/core/store';
-import { setStreakWidgetUser } from '@/features/widgets/streak-widget-sync';
-import { authStateChanged, toAuthUser } from '../store/auth-slice';
+import { queryClient } from "@/app/query-client";
+import { auth } from "@/core/config/firebase";
+import { useAppDispatch } from "@/core/store";
+import { setStreakWidgetUser } from "@/features/widgets/streak-widget-sync";
+import { useWorkoutStore } from "@/features/workout/store/workout-store";
+import { authStateChanged, toAuthUser } from "../store/auth-slice";
 
 export function AuthStateSync() {
   const dispatch = useAppDispatch();
