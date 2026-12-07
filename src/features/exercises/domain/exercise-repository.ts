@@ -1,4 +1,4 @@
-import type { Exercise } from './exercise';
+import type { Exercise } from "./exercise";
 
 export interface ExerciseRepository {
   getAll(): Promise<Exercise[]>;
