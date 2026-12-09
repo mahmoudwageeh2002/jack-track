@@ -1,13 +1,18 @@
 export type MuscleGroup =
-  | 'chest'
-  | 'back'
-  | 'legs'
-  | 'shoulders'
-  | 'biceps'
-  | 'triceps'
-  | 'core';
+  | "chest"
+  | "back"
+  | "legs"
+  | "shoulders"
+  | "biceps"
+  | "triceps"
+  | "core";
 
-export type Equipment = 'barbell' | 'dumbbell' | 'machine' | 'bodyweight' | 'cable';
+export type Equipment =
+  | "barbell"
+  | "dumbbell"
+  | "machine"
+  | "bodyweight"
+  | "cable";
 
 export type Exercise = {
   id: string;
@@ -21,5 +26,5 @@ export type Exercise = {
   instructions: string[];
   createdAt: Date;
   createdBy: string;
-  status: 'active' | 'inactive';
+  status: "active" | "inactive";
 };
