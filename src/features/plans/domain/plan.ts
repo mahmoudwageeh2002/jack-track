@@ -21,8 +21,8 @@ export type Plan = {
   id: string;
   name: string;
   description: string;
-  level: 'beginner' | 'intermediate' | 'advanced';
-  goal: 'muscle_gain' | 'strength' | 'fat_loss';
+  level: "beginner" | "intermediate" | "advanced";
+  goal: "muscle_gain" | "strength" | "fat_loss";
   days: PlanDay[];
   isOfficial: boolean;
   createdAt: Date;
